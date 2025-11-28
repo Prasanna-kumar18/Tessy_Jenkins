@@ -1,0 +1,4 @@
+-IC:/PROGRA~1/Razorcat/TESSY_5.1/sys/include
+-IC:/PROGRA~1/Razorcat/TESSY_5.1/sys/include/tessy
+-IC:/PROGRA~1/Razorcat/TESSY_5.1/sys/include/tessy/comm
+-I"C:/Users/prasa/OneDrive/Desktop/Tessy/SPEED_~1"

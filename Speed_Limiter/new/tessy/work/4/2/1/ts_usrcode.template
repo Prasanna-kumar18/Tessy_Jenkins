@@ -1,0 +1,38 @@
+/*
+ * TESSY User code template file
+ *
+ * Prolog and Epilog functions are appended to the file.
+ * Driver generated code is inserted at the marker $Generated Usercode
+ */
+#include "tsteval.h"
+
+$Generated Usercode
+
+/*
+* User code to execute before test execution starts.
+ */
+void ts_tobj_prolog (void) {
+
+}
+
+/*
+* User code to execute after test execution finished.
+ */
+void ts_tobj_epilog (void) {
+
+}
+
+/*
+ * This function is called each time just before
+ * a specific testcase and teststep is executed.
+ */
+void ts_tc_prolog (void) {
+}
+
+
+/*
+ * This function is called each time just after
+ * a specific testcase and teststep was executed.
+ */
+void ts_tc_epilog (void) {
+}

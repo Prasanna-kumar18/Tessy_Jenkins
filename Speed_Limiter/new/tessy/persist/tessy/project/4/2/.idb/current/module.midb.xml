@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<mod id="61b2cc15-e9d0-4977-92e8-c9bdbc10e156" lid="10" md5="39188bae4860109e2b6243f4100ee9e1" opt="7" ver="24">
+  <funcs>
+    <func decl="SpeedLimiterOutput_t SpeedLimiter_Execute(speed_kph,int)" id="2" md5="5b84296b51cf4a58431679d3052e0507" mod="1" nam="SpeedLimiter_Execute" scp="2" src="1" srcid="1">
+      <coverage c0="6" c1="8" c2="8" mcc="8" mcdc="8"/>
+      <metrics calls="0" depth="1" mccabe="5" stmts="16"/>
+    </func>
+  </funcs>
+  <types>
+    <typedef id="4" nam="speed_kph" tc="10" tmd="0x800000000000000"/>
+    <struct id="2" nam="SpeedLimiterOutput" src="1">
+      <comp id="1" nam="limitedSpeedKph" tc="10" tmd="0x800000000000000"/>
+      <comp id="2" nam="errorInputInvalid" tc="10" tmd="0x800000000000000"/>
+    </struct>
+    <typedef id="3" nam="SpeedLimiterOutput_t" src="1" trf="2"/>
+  </types>
+  <vars/>
+</mod>

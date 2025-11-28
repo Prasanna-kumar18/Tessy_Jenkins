@@ -1,0 +1,20 @@
+/*
+ * TESSY User code template file
+ *
+ * Necessary include files are inserted at the marker $Includes.
+ * User code definitions are inserted at the marker $Definitions.
+ */
+#include "tsteval.h"
+
+#ifndef TS_CURRENT_TESTCASE_DEFINED
+	/* Current Testcase / Teststep and repeatcount*/
+	extern TESSY_uint32   TS_CURRENT_TESTCASE;
+	extern TESSY_uint32   TS_CURRENT_TESTSTEP;
+	extern TESSY_uint32   TS_REPEAT_COUNT;
+#endif
+
+$Parameter Defines
+
+/*
+ * User definitions
+ */

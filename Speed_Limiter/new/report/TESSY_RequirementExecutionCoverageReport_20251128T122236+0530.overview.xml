@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coveragesummary>
+	<info tessyversion="5.1.14" projectname="Speed_Limiter" date="2025-11-28" time="12:22:36+0530" kind-of-coverage="execution"/>
+	<matrixInfo matrix="Speed_Matrix" numberOfMatrices="1">
+		<selectedtestmeans>
+			<testmean name="Unit Test" alias="Unit"/>
+		</selectedtestmeans>
+	</matrixInfo>
+	<requirementdocuments>
+		<requirementdocument title="Speed_Limiter" alias="SPEED" matrix="Speed_Matrix">
+			<overview>
+				<state name="UNLINKED" count="0"/>
+				<state name="NONE_EXECUTED" count="0"/>
+				<state name="SOME_PASSED_OR_FAILED" count="0"/>
+				<state name="SOME_PASSED" count="0"/>
+				<state name="ALL_PASSED_OR_FAILED" count="0"/>
+				<state name="ALL_PASSED" count="8"/>
+			</overview>
+			<requirements>
+				<requirement identifier="[SPEED:2-1.0]" id="2" version="1.0" contentType="PLAIN" shortdescription="R1" text="The function shall take the requested vehicle speed in km/h as input and output a limited speed value in km/h." linkedtests="2" notexecutedtests="0" passedtests="2" failedtests="0" state="ALL_PASSED">
+					<testcases>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 2" state="PASSED" uuid="ca902ebe-691f-41a6-ad38-91437c79799c" description="" specification=""/>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 3" state="PASSED" uuid="4f536d51-5c15-49da-82dc-0827c874b607" description="" specification=""/>
+					</testcases>
+				</requirement>
+				<requirement identifier="[SPEED:3-1.0]" id="3" version="1.0" contentType="PLAIN" shortdescription="R2" text="If the requested speed is negative, the output limited speed shall be set to 0 km/h and an input-invalid error flag shall be set." linkedtests="1" notexecutedtests="0" passedtests="1" failedtests="0" state="ALL_PASSED">
+					<testcases>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 1" state="PASSED" uuid="b94d6cdb-8c6e-4683-9637-64b9e1a5d250" description="" specification=""/>
+					</testcases>
+				</requirement>
+				<requirement identifier="[SPEED:4-1.0]" id="4" version="1.0" contentType="PLAIN" shortdescription="R3" text="If the requested speed is non-negative and less than or equal to the maximum allowed speed, the output limited speed shall be equal to the requested speed." linkedtests="1" notexecutedtests="0" passedtests="1" failedtests="0" state="ALL_PASSED">
+					<testcases>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 4" state="PASSED" uuid="db30f6c5-39e6-47f5-82b7-14ae897396dc" description="" specification=""/>
+					</testcases>
+				</requirement>
+				<requirement identifier="[SPEED:5-1.0]" id="5" version="1.0" contentType="PLAIN" shortdescription="R4" text="If the requested speed is greater than the maximum allowed speed, the output limited speed shall be set to the configured maximum speed.&#10;" linkedtests="1" notexecutedtests="0" passedtests="1" failedtests="0" state="ALL_PASSED">
+					<testcases>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 4" state="PASSED" uuid="db30f6c5-39e6-47f5-82b7-14ae897396dc" description="" specification=""/>
+					</testcases>
+				</requirement>
+				<requirement identifier="[SPEED:6-1.0]" id="6" version="1.0" contentType="PLAIN" shortdescription="R5" text="If the limp-home mode is not active, only the maximum speed limitation shall apply.&#10;" linkedtests="1" notexecutedtests="0" passedtests="1" failedtests="0" state="ALL_PASSED">
+					<testcases>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 4" state="PASSED" uuid="db30f6c5-39e6-47f5-82b7-14ae897396dc" description="" specification=""/>
+					</testcases>
+				</requirement>
+				<requirement identifier="[SPEED:7-1.0]" id="7" version="1.0" contentType="PLAIN" shortdescription="R6" text="If the limp-home mode is active and the limited speed is greater than the configured limp-home speed, the output limited speed shall be reduced to the limp-home speed.&#10;" linkedtests="2" notexecutedtests="0" passedtests="2" failedtests="0" state="ALL_PASSED">
+					<testcases>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 6" state="PASSED" uuid="fecaf5ca-b5a1-4bf0-b737-fc86870b6c1e" description="" specification=""/>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 7" state="PASSED" uuid="bc6c773e-138a-4ada-9841-5f3307ee9a60" description="" specification=""/>
+					</testcases>
+				</requirement>
+				<requirement identifier="[SPEED:8-1.0]" id="8" version="1.0" contentType="PLAIN" shortdescription="R7" text="If the limp-home mode is active and the limited speed is less than or equal to the limp-home speed, the output limited speed shall remain unchanged.&#10;" linkedtests="1" notexecutedtests="0" passedtests="1" failedtests="0" state="ALL_PASSED">
+					<testcases>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 5" state="PASSED" uuid="848d5bd0-2306-409d-85ed-f5d1c19a8555" description="" specification=""/>
+					</testcases>
+				</requirement>
+				<requirement identifier="[SPEED:9-1.0]" id="9" version="1.0" contentType="PLAIN" shortdescription="R8" text="In all cases, the output limited speed shall never be negative.&#10;" linkedtests="7" notexecutedtests="0" passedtests="7" failedtests="0" state="ALL_PASSED">
+					<testcases>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 1" state="PASSED" uuid="b94d6cdb-8c6e-4683-9637-64b9e1a5d250" description="" specification=""/>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 2" state="PASSED" uuid="ca902ebe-691f-41a6-ad38-91437c79799c" description="" specification=""/>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 3" state="PASSED" uuid="4f536d51-5c15-49da-82dc-0827c874b607" description="" specification=""/>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 4" state="PASSED" uuid="db30f6c5-39e6-47f5-82b7-14ae897396dc" description="" specification=""/>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 5" state="PASSED" uuid="848d5bd0-2306-409d-85ed-f5d1c19a8555" description="" specification=""/>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 6" state="PASSED" uuid="fecaf5ca-b5a1-4bf0-b737-fc86870b6c1e" description="" specification=""/>
+						<testcase path="Unit Tests/Speed_Limiter" module="Speed_Limiter" testobject="SpeedLimiter_Execute" tc="Test Case 7" state="PASSED" uuid="bc6c773e-138a-4ada-9841-5f3307ee9a60" description="" specification=""/>
+					</testcases>
+				</requirement>
+			</requirements>
+		</requirementdocument>
+	</requirementdocuments>
+</coveragesummary>

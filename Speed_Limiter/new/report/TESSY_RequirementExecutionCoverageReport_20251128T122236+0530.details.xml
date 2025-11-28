@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<planning-execution-coverage
+    description=""
+    filter=""
+    date="2025-11-28"
+    time="12:22:36+0530">
+	<modules>
+		<module
+		    name="Speed_Limiter"
+		    orderNo="0"
+		    parentFolder="Unit Tests"
+		    uuid="792f6d28-33c6-448f-83cd-ddf3c6ed1739"
+		    specification=""
+		    description="">
+			<testObjects>
+				<testObject
+				    name="SpeedLimiter_Execute"
+				    orderNo="1"
+				    uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd"
+				    specification=""
+				    description="">
+					<results>
+						<result
+						    name="SpeedLimiter_Execute"
+						    type="testobject"
+						    orderNo="2">
+						</result>
+						<result
+						    name="Test Case 1"
+						    type="testcase"
+						    orderNo="0"
+						    uuid="b94d6cdb-8c6e-4683-9637-64b9e1a5d250"
+						    description=""
+						    specification="">
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:3-1.0]"
+							    id="3"
+							    version="1.0"
+							    text="If the requested speed is negative, the output limited speed shall be set to 0 km/h and an input-invalid error flag shall be set."
+							    description="R2"
+							    orderNo="3"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:9-1.0]"
+							    id="9"
+							    version="1.0"
+							    text="In all cases, the output limited speed shall never be negative.&#10;"
+							    description="R8"
+							    orderNo="9"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+						</result>
+						<result
+						    name="Test Case 2"
+						    type="testcase"
+						    orderNo="1"
+						    uuid="ca902ebe-691f-41a6-ad38-91437c79799c"
+						    description=""
+						    specification="">
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:2-1.0]"
+							    id="2"
+							    version="1.0"
+							    text="The function shall take the requested vehicle speed in km/h as input and output a limited speed value in km/h."
+							    description="R1"
+							    orderNo="2"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:9-1.0]"
+							    id="9"
+							    version="1.0"
+							    text="In all cases, the output limited speed shall never be negative.&#10;"
+							    description="R8"
+							    orderNo="9"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+						</result>
+						<result
+						    name="Test Case 3"
+						    type="testcase"
+						    orderNo="2"
+						    uuid="4f536d51-5c15-49da-82dc-0827c874b607"
+						    description=""
+						    specification="">
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:2-1.0]"
+							    id="2"
+							    version="1.0"
+							    text="The function shall take the requested vehicle speed in km/h as input and output a limited speed value in km/h."
+							    description="R1"
+							    orderNo="2"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:9-1.0]"
+							    id="9"
+							    version="1.0"
+							    text="In all cases, the output limited speed shall never be negative.&#10;"
+							    description="R8"
+							    orderNo="9"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+						</result>
+						<result
+						    name="Test Case 4"
+						    type="testcase"
+						    orderNo="3"
+						    uuid="db30f6c5-39e6-47f5-82b7-14ae897396dc"
+						    description=""
+						    specification="">
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:4-1.0]"
+							    id="4"
+							    version="1.0"
+							    text="If the requested speed is non-negative and less than or equal to the maximum allowed speed, the output limited speed shall be equal to the requested speed."
+							    description="R3"
+							    orderNo="4"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:5-1.0]"
+							    id="5"
+							    version="1.0"
+							    text="If the requested speed is greater than the maximum allowed speed, the output limited speed shall be set to the configured maximum speed.&#10;"
+							    description="R4"
+							    orderNo="5"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:6-1.0]"
+							    id="6"
+							    version="1.0"
+							    text="If the limp-home mode is not active, only the maximum speed limitation shall apply.&#10;"
+							    description="R5"
+							    orderNo="6"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:9-1.0]"
+							    id="9"
+							    version="1.0"
+							    text="In all cases, the output limited speed shall never be negative.&#10;"
+							    description="R8"
+							    orderNo="9"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+						</result>
+						<result
+						    name="Test Case 5"
+						    type="testcase"
+						    orderNo="4"
+						    uuid="848d5bd0-2306-409d-85ed-f5d1c19a8555"
+						    description=""
+						    specification="">
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:8-1.0]"
+							    id="8"
+							    version="1.0"
+							    text="If the limp-home mode is active and the limited speed is less than or equal to the limp-home speed, the output limited speed shall remain unchanged.&#10;"
+							    description="R7"
+							    orderNo="8"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:9-1.0]"
+							    id="9"
+							    version="1.0"
+							    text="In all cases, the output limited speed shall never be negative.&#10;"
+							    description="R8"
+							    orderNo="9"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+						</result>
+						<result
+						    name="Test Case 6"
+						    type="testcase"
+						    orderNo="5"
+						    uuid="fecaf5ca-b5a1-4bf0-b737-fc86870b6c1e"
+						    description=""
+						    specification="">
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:7-1.0]"
+							    id="7"
+							    version="1.0"
+							    text="If the limp-home mode is active and the limited speed is greater than the configured limp-home speed, the output limited speed shall be reduced to the limp-home speed.&#10;"
+							    description="R6"
+							    orderNo="7"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:9-1.0]"
+							    id="9"
+							    version="1.0"
+							    text="In all cases, the output limited speed shall never be negative.&#10;"
+							    description="R8"
+							    orderNo="9"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+						</result>
+						<result
+						    name="Test Case 7"
+						    type="testcase"
+						    orderNo="6"
+						    uuid="bc6c773e-138a-4ada-9841-5f3307ee9a60"
+						    description=""
+						    specification="">
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:7-1.0]"
+							    id="7"
+							    version="1.0"
+							    text="If the limp-home mode is active and the limited speed is greater than the configured limp-home speed, the output limited speed shall be reduced to the limp-home speed.&#10;"
+							    description="R6"
+							    orderNo="7"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+							<requirement
+							    contentType="PLAIN"
+							    identifier="[SPEED:9-1.0]"
+							    id="9"
+							    version="1.0"
+							    text="In all cases, the output limited speed shall never be negative.&#10;"
+							    description="R8"
+							    orderNo="9"
+							    status="PASSED"
+							    document="SPEED"
+							    isDeleted="false"/>
+						</result>
+					</results>
+				</testObject>
+			</testObjects>
+			<results>
+				<result
+				    name="Speed_Limiter"
+				    type="module"
+				    orderNo="3">
+				</result>
+			</results>
+		</module>
+	</modules>
+</planning-execution-coverage>

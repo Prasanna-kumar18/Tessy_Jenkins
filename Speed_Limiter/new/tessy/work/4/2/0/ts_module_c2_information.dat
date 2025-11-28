@@ -1,0 +1,24 @@
+DateTime: 27.11.2025 10:02:27
+File: C:\Users\prasa\OneDrive\Desktop\Tessy\Speed_Limiter\Speed_Limiter.c
+Function: SpeedLimiter_Execute
+Id: 16777218
+Return: 0
+C1Branches: 8
+C0Branches: 5
+Synthetic: 6,12,9
+Statements: 1
+Condition: 1 26 8 0
+Atom: 1 (requestedSpeedKph < 0)
+Expression: 1
+Statements: 4
+Condition: 4 38 8 0
+Atom: 2 (temp > 180)
+Expression: 2
+Statements: 7
+Condition: 7 44 8 0
+Atom: 3 (limpHomeActive != 0)
+Expression: 3
+Statements: 10
+Condition: 10 46 12 0
+Atom: 4 (temp > 60)
+Expression: 4

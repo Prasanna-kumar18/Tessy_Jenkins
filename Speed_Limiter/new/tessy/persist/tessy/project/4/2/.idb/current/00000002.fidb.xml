@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<func id="2" nam="SpeedLimiter_Execute">
+  <ret id="1" ips="4" pas="4" tc="27" trf="3">
+    <comp id="1" ips="1" pas="4"/>
+    <comp id="2" ips="1" pas="4"/>
+  </ret>
+  <parms>
+    <parm id="4" ips="2" nam="requestedSpeedKph" pas="2" tc="10" tmd="0x800000000000000" trf="4"/>
+    <parm id="5" ips="2" nam="limpHomeActive" pas="2" tc="10" tmd="0x800000000000000"/>
+  </parms>
+</func>

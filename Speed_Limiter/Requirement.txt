@@ -1,0 +1,18 @@
+RequirementText
+The function SpeedLimiter_Execute shall limit a requested vehicle speed to a safe and allowed range.
+
+R1: The function shall take the requested vehicle speed in km/h as input and output a limited speed value in km/h.
+
+R2: If the requested speed is negative, the output limited speed shall be set to 0 km/h and an input-invalid error flag shall be set.
+
+R3: If the requested speed is non-negative and less than or equal to the maximum allowed speed, the output limited speed shall be equal to the requested speed.
+
+R4: If the requested speed is greater than the maximum allowed speed, the output limited speed shall be set to the configured maximum speed.
+
+R5: If the limp-home mode is not active, only the maximum speed limitation shall apply.
+
+R6: If the limp-home mode is active and the limited speed is greater than the configured limp-home speed, the output limited speed shall be reduced to the limp-home speed.
+
+R7: If the limp-home mode is active and the limited speed is less than or equal to the limp-home speed, the output limited speed shall remain unchanged.
+
+R8: In all cases, the output limited speed shall never be negative.

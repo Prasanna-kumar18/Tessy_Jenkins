@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<requirementdocument name="Speed_Limiter" description="" alias="SPEED" version="1.0" contenttype="PLAIN" productName="TESSY" productVersion="5.1.14">
+	<changelog>
+		<changelogentry author="prasa" date="2025-11-27 10:39:09+0530" version="1.0" comment="V 1.0"/>
+	</changelog>
+	<attributedefinitionlist>
+	</attributedefinitionlist>
+	<attributelist>
+	</attributelist>
+	<element type="CHAPTER" name="Unit_Testing" version="1.0" id="1" number="1" creationuser="prasa" creationdate="2025-11-27 10:39:10+0530" modificationuser="prasa" modificationdate="2025-11-27 10:39:10+0530" level="0">
+		<attributedefinitionlist>
+		</attributedefinitionlist>
+		<attributelist>
+		</attributelist>
+	</element>
+	<element type="REQUIREMENT" id="2" identifier="[SPEED:2-1.0]" documentalias="SPEED" shortdescription="R1" text="The function shall take the requested vehicle speed in km/h as input and output a limited speed value in km/h." priority="UNDEFINED" version="1.0" creationuser="prasa" creationdate="2025-11-27 10:39:10+0530" modificationuser="prasa" modificationdate="2025-11-27 10:39:10+0530" level="1">
+		<attributedefinitionlist>
+		</attributedefinitionlist>
+		<attributelist>
+		</attributelist>
+	</element>
+	<element type="REQUIREMENT" id="3" identifier="[SPEED:3-1.0]" documentalias="SPEED" shortdescription="R2" text="If the requested speed is negative, the output limited speed shall be set to 0 km/h and an input-invalid error flag shall be set." priority="UNDEFINED" version="1.0" creationuser="prasa" creationdate="2025-11-27 10:39:10+0530" modificationuser="prasa" modificationdate="2025-11-27 10:39:10+0530" level="1">
+		<attributedefinitionlist>
+		</attributedefinitionlist>
+		<attributelist>
+		</attributelist>
+	</element>
+	<element type="REQUIREMENT" id="4" identifier="[SPEED:4-1.0]" documentalias="SPEED" shortdescription="R3" text="If the requested speed is non-negative and less than or equal to the maximum allowed speed, the output limited speed shall be equal to the requested speed." priority="UNDEFINED" version="1.0" creationuser="prasa" creationdate="2025-11-27 10:39:10+0530" modificationuser="prasa" modificationdate="2025-11-27 10:39:10+0530" level="1">
+		<attributedefinitionlist>
+		</attributedefinitionlist>
+		<attributelist>
+		</attributelist>
+	</element>
+	<element type="REQUIREMENT" id="5" identifier="[SPEED:5-1.0]" documentalias="SPEED" shortdescription="R4" text="If the requested speed is greater than the maximum allowed speed, the output limited speed shall be set to the configured maximum speed." priority="UNDEFINED" version="1.0" creationuser="prasa" creationdate="2025-11-27 10:39:10+0530" modificationuser="prasa" modificationdate="2025-11-27 10:39:10+0530" level="1">
+		<attributedefinitionlist>
+		</attributedefinitionlist>
+		<attributelist>
+		</attributelist>
+	</element>
+	<element type="REQUIREMENT" id="6" identifier="[SPEED:6-1.0]" documentalias="SPEED" shortdescription="R5" text="If the limp-home mode is not active, only the maximum speed limitation shall apply." priority="UNDEFINED" version="1.0" creationuser="prasa" creationdate="2025-11-27 10:39:10+0530" modificationuser="prasa" modificationdate="2025-11-27 10:39:10+0530" level="1">
+		<attributedefinitionlist>
+		</attributedefinitionlist>
+		<attributelist>
+		</attributelist>
+	</element>
+	<element type="REQUIREMENT" id="7" identifier="[SPEED:7-1.0]" documentalias="SPEED" shortdescription="R6" text="If the limp-home mode is active and the limited speed is greater than the configured limp-home speed, the output limited speed shall be reduced to the limp-home speed." priority="UNDEFINED" version="1.0" creationuser="prasa" creationdate="2025-11-27 10:39:10+0530" modificationuser="prasa" modificationdate="2025-11-27 10:39:10+0530" level="1">
+		<attributedefinitionlist>
+		</attributedefinitionlist>
+		<attributelist>
+		</attributelist>
+	</element>
+	<element type="REQUIREMENT" id="8" identifier="[SPEED:8-1.0]" documentalias="SPEED" shortdescription="R7" text="If the limp-home mode is active and the limited speed is less than or equal to the limp-home speed, the output limited speed shall remain unchanged." priority="UNDEFINED" version="1.0" creationuser="prasa" creationdate="2025-11-27 10:39:10+0530" modificationuser="prasa" modificationdate="2025-11-27 10:39:10+0530" level="1">
+		<attributedefinitionlist>
+		</attributedefinitionlist>
+		<attributelist>
+		</attributelist>
+	</element>
+	<element type="REQUIREMENT" id="9" identifier="[SPEED:9-1.0]" documentalias="SPEED" shortdescription="R8" text="In all cases, the output limited speed shall never be negative." priority="UNDEFINED" version="1.0" creationuser="prasa" creationdate="2025-11-27 10:39:10+0530" modificationuser="prasa" modificationdate="2025-11-27 10:39:10+0530" level="1">
+		<attributedefinitionlist>
+		</attributedefinitionlist>
+		<attributelist>
+		</attributelist>
+	</element>
+</requirementdocument>

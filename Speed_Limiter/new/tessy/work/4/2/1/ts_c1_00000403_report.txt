@@ -1,0 +1,74 @@
+*******************************************************************************
+* MODULE                   Speed_Limiter
+* TESTOBJECT               SpeedLimiter_Execute
+*******************************************************************************
+* MODE OF INSTRUMENTATION  testobject only
+* TESSY VERSION            5.1.14
+* DATE OF INSTRUMENTATION  27.11.2025 11:21:12
+*******************************************************************************
+* C1-COVERAGE              100.00 %
+*******************************************************************************
+* BRANCHES                 8
+* UNREACHED BRANCHES       0
+* REACHED BRANCHES         8
+*******************************************************************************
+* SOURCE(S):
+* C:\Users\prasa\OneDrive\Desktop\Tessy\Speed_Limiter\Speed_Limiter.c
+*******************************************************************************
+
+-------------------------------------------------------------------------------
+  File:       C:\Users\prasa\OneDrive\Desktop\Tessy\Speed_Limiter\Speed_Limiter.c
+  Function:   SpeedLimiter_Execute
+  Line:       17
+  Coverage:   100.00 %
+  Branches:   8
+  Unreached:  0
+  Reached:    8
+---------+---------------------------------------------------------------------
+         | SpeedLimiterOutput_t SpeedLimiter_Execute(speed_kph requestedSpeedKph,
+         |                                           int limpHomeActive)
+         | {
+       7 |
+         |     SpeedLimiterOutput_t out;
+         |     int temp;
+         | 
+         |     /* default: no error */
+         |     out.errorInputInvalid = 0;
+         | 
+         |     if (requestedSpeedKph < 0)
+         |     {
+         |         /* Invalid input */
+       1 |
+         |         temp = 0;
+         |         out.errorInputInvalid = 1;
+         |     }
+         |     else
+         |     {
+       6 |
+         |         temp = requestedSpeedKph;
+         |     }
+         | 
+         |     /* Apply normal maximum speed limitation */
+         |     if (temp > MAX_SPEED_KPH)
+         |     {
+       2 |
+         |         temp = MAX_SPEED_KPH;
+         |     }
+       5 |
+         | 
+         |     /* Limp home overrides everything */
+         |     if (limpHomeActive != 0)
+         |     {
+       3 |
+         |         if (temp > LIMP_SPEED_KPH)
+         |         {
+       2 |
+         |             temp = LIMP_SPEED_KPH;
+         |         }
+       1 |
+         |     }
+       4 |
+         | 
+         |     out.limitedSpeedKph = temp;
+         |     return out;
+         | }

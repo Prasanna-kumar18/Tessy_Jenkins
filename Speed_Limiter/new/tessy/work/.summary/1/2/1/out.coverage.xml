@@ -1,0 +1,246 @@
+<coverage_data mode="testobject">
+	<dc_tables row_count="8" reached_rows_count="8">
+		<coverage_table id="1" coverage="100" row_count="2" reached_rows_count="2">
+			<row>
+				<column value="(requestedSpeedKph &lt; 0)"/>
+				<column value="Reached"/>
+			</row>
+			<row>
+				<column value="0"/>
+				<column value="X"/>
+			</row>
+			<row>
+				<column value="1"/>
+				<column value="X"/>
+			</row>
+		</coverage_table>
+		<coverage_table id="4" coverage="100" row_count="2" reached_rows_count="2">
+			<row>
+				<column value="(temp &gt; 180)"/>
+				<column value="Reached"/>
+			</row>
+			<row>
+				<column value="0"/>
+				<column value="X"/>
+			</row>
+			<row>
+				<column value="1"/>
+				<column value="X"/>
+			</row>
+		</coverage_table>
+		<coverage_table id="7" coverage="100" row_count="2" reached_rows_count="2">
+			<row>
+				<column value="(limpHomeActive != 0)"/>
+				<column value="Reached"/>
+			</row>
+			<row>
+				<column value="0"/>
+				<column value="X"/>
+			</row>
+			<row>
+				<column value="1"/>
+				<column value="X"/>
+			</row>
+		</coverage_table>
+		<coverage_table id="10" coverage="100" row_count="2" reached_rows_count="2">
+			<row>
+				<column value="(temp &gt; 60)"/>
+				<column value="Reached"/>
+			</row>
+			<row>
+				<column value="0"/>
+				<column value="X"/>
+			</row>
+			<row>
+				<column value="1"/>
+				<column value="X"/>
+			</row>
+		</coverage_table>
+	</dc_tables>
+	<mcdc_tables row_count="8" reached_rows_count="8">
+		<coverage_table id="1" coverage="100" row_count="2" reached_rows_count="2">
+			<row>
+				<column value="(requestedSpeedKph &lt; 0)"/>
+				<column value="Teststep"/>
+			</row>
+			<row>
+				<column value="0"/>
+				<column value="2.1"/>
+			</row>
+			<row>
+				<column value="1"/>
+				<column value="1.1"/>
+			</row>
+		</coverage_table>
+		<coverage_table id="4" coverage="100" row_count="2" reached_rows_count="2">
+			<row>
+				<column value="(temp &gt; 180)"/>
+				<column value="Teststep"/>
+			</row>
+			<row>
+				<column value="0"/>
+				<column value="1.1"/>
+			</row>
+			<row>
+				<column value="1"/>
+				<column value="4.1"/>
+			</row>
+		</coverage_table>
+		<coverage_table id="7" coverage="100" row_count="2" reached_rows_count="2">
+			<row>
+				<column value="(limpHomeActive != 0)"/>
+				<column value="Teststep"/>
+			</row>
+			<row>
+				<column value="0"/>
+				<column value="1.1"/>
+			</row>
+			<row>
+				<column value="1"/>
+				<column value="5.1"/>
+			</row>
+		</coverage_table>
+		<coverage_table id="10" coverage="100" row_count="2" reached_rows_count="2">
+			<row>
+				<column value="(temp &gt; 60)"/>
+				<column value="Teststep"/>
+			</row>
+			<row>
+				<column value="0"/>
+				<column value="5.1"/>
+			</row>
+			<row>
+				<column value="1"/>
+				<column value="6.1"/>
+			</row>
+		</coverage_table>
+	</mcdc_tables>
+	<c0_data coverage="100.00" number_branches="10" reached_branches="10">
+		<teststep id="1.1">
+			<function id="16777218" count="1"/>
+			<statement id="1" count="1"/>
+			<branch id="2" count="1"/>
+			<statement id="4" count="1"/>
+			<branch id="6" count="0" synthetic="1"/>
+			<statement id="7" count="1"/>
+			<branch id="9" count="0" synthetic="1"/>
+			<statement id="-16777218" count="1"/>
+		</teststep>
+		<teststep id="2.1">
+			<function id="16777218" count="1"/>
+			<statement id="1" count="1"/>
+			<branch id="3" count="1"/>
+			<statement id="4" count="1"/>
+			<branch id="6" count="0" synthetic="1"/>
+			<statement id="7" count="1"/>
+			<branch id="9" count="0" synthetic="1"/>
+			<statement id="-16777218" count="1"/>
+		</teststep>
+		<teststep id="3.1">
+			<function id="16777218" count="1"/>
+			<statement id="1" count="1"/>
+			<branch id="3" count="1"/>
+			<statement id="4" count="1"/>
+			<branch id="6" count="0" synthetic="1"/>
+			<statement id="7" count="1"/>
+			<branch id="9" count="0" synthetic="1"/>
+			<statement id="-16777218" count="1"/>
+		</teststep>
+		<teststep id="4.1">
+			<function id="16777218" count="1"/>
+			<statement id="1" count="1"/>
+			<branch id="3" count="1"/>
+			<statement id="4" count="1"/>
+			<branch id="5" count="1"/>
+			<statement id="7" count="1"/>
+			<branch id="9" count="0" synthetic="1"/>
+			<statement id="-16777218" count="1"/>
+		</teststep>
+		<teststep id="5.1">
+			<function id="16777218" count="1"/>
+			<statement id="1" count="1"/>
+			<branch id="3" count="1"/>
+			<statement id="4" count="1"/>
+			<branch id="6" count="0" synthetic="1"/>
+			<statement id="7" count="1"/>
+			<branch id="8" count="1"/>
+			<statement id="10" count="1"/>
+			<branch id="12" count="0" synthetic="1"/>
+			<statement id="-16777218" count="1"/>
+		</teststep>
+		<teststep id="6.1">
+			<function id="16777218" count="1"/>
+			<statement id="1" count="1"/>
+			<branch id="3" count="1"/>
+			<statement id="4" count="1"/>
+			<branch id="6" count="0" synthetic="1"/>
+			<statement id="7" count="1"/>
+			<branch id="8" count="1"/>
+			<statement id="10" count="1"/>
+			<branch id="11" count="1"/>
+			<statement id="-16777218" count="1"/>
+		</teststep>
+		<teststep id="7.1">
+			<function id="16777218" count="1"/>
+			<statement id="1" count="1"/>
+			<branch id="3" count="1"/>
+			<statement id="4" count="1"/>
+			<branch id="5" count="1"/>
+			<statement id="7" count="1"/>
+			<branch id="8" count="1"/>
+			<statement id="10" count="1"/>
+			<branch id="11" count="1"/>
+			<statement id="-16777218" count="1"/>
+		</teststep>
+	</c0_data>
+	<c1_data coverage="100.00" number_branches="8" reached_branches="8">
+		<teststep id="1.1">
+			<function id="16777218" count="1"/>
+			<branch id="2" count="1"/>
+			<branch id="6" count="1"/>
+			<branch id="9" count="1"/>
+		</teststep>
+		<teststep id="2.1">
+			<function id="16777218" count="1"/>
+			<branch id="3" count="1"/>
+			<branch id="6" count="1"/>
+			<branch id="9" count="1"/>
+		</teststep>
+		<teststep id="3.1">
+			<function id="16777218" count="1"/>
+			<branch id="3" count="1"/>
+			<branch id="6" count="1"/>
+			<branch id="9" count="1"/>
+		</teststep>
+		<teststep id="4.1">
+			<function id="16777218" count="1"/>
+			<branch id="3" count="1"/>
+			<branch id="5" count="1"/>
+			<branch id="9" count="1"/>
+		</teststep>
+		<teststep id="5.1">
+			<function id="16777218" count="1"/>
+			<branch id="3" count="1"/>
+			<branch id="6" count="1"/>
+			<branch id="8" count="1"/>
+			<branch id="12" count="1"/>
+		</teststep>
+		<teststep id="6.1">
+			<function id="16777218" count="1"/>
+			<branch id="3" count="1"/>
+			<branch id="6" count="1"/>
+			<branch id="8" count="1"/>
+			<branch id="11" count="1"/>
+		</teststep>
+		<teststep id="7.1">
+			<function id="16777218" count="1"/>
+			<branch id="3" count="1"/>
+			<branch id="5" count="1"/>
+			<branch id="8" count="1"/>
+			<branch id="11" count="1"/>
+		</teststep>
+	</c1_data>
+	<reached_functions>
+		<function id="16777218"/>
+	</reached_functions>
+</coverage_data>

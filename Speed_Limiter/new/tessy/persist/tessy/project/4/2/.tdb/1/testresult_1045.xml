@@ -1,0 +1,220 @@
+<report xml_version="3" tessy_version="5.1.14" testobject_name="SpeedLimiter_Execute" testobject_uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd" success="notok">
+	<summary>
+		<info project_name="Speed_Limiter" module_name="Speed_Limiter" module_uuid="792f6d28-33c6-448f-83cd-ddf3c6ed1739" testobject_name="SpeedLimiter_Execute" testobject_uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd" testobject_last_modified="2025-11-27 11:20:21+0530" cte_file="false" has_faultinjections="false" date="2025-11-27" time="11:20:30+0530" user="prasa" host="Prasanna-Official"/>
+		<coverage instrumentation="Test object only">
+			<c0 name="Statement Coverage (C0)" success="ok" total="10" reached="10" notreached="0" percentage="100"/>
+			<c1 name="Branch Coverage (C1)" success="ok" total="8" reached="8" notreached="0" percentage="100"/>
+			<dc name="Decision Coverage (DC)" success="ok" total="8" reached="8" notreached="0" percentage="100"/>
+			<mcdc name="Modified Condition / Decision Coverage (MC/DC)" success="ok" total="8" reached="8" notreached="0" percentage="100"/>
+		</coverage>
+		<comments>
+		</comments>
+		<statistic total="7" ok="6" ok_list="1.1;2.1;3.1;4.1;5.1;6.1" notok="1" notok_list="7.1" notexecuted="0" notexecuted_list=""/>
+		<metrics>
+			<cc_total value="5" result="ok"/>
+			<result_significance value="true" result="ok"/>
+			<tc_cc_ratio value="1.40" result="ok"/>
+			<estimated_time value="83"/>
+			<actual_time value=""/>
+		</metrics>
+		
+		<interface>
+		  <mod id="61b2cc15-e9d0-4977-92e8-c9bdbc10e156" lid="10" opt="7" ver="24">
+		    <funcs>
+		      <func decl="SpeedLimiterOutput_t SpeedLimiter_Execute(speed_kph,int)" id="2" mod="1" nam="SpeedLimiter_Execute" scp="2" src="1">
+		        <coverage c0="6" c1="8" c2="8" mcc="8" mcdc="8"/>
+		        <metrics calls="0" depth="1" mccabe="5" stmts="16"/>
+		      </func>
+		    </funcs>
+		    <types>
+		      <typedef id="4" nam="speed_kph" tc="10" tmd="0x800000000000000"/>
+		      <struct id="2" nam="SpeedLimiterOutput" src="1">
+		        <comp id="1" nam="limitedSpeedKph" tc="10" tmd="0x800000000000000"/>
+		        <comp id="2" nam="errorInputInvalid" tc="10" tmd="0x800000000000000"/>
+		      </struct>
+		      <typedef id="3" nam="SpeedLimiterOutput_t" src="1" trf="2"/>
+		    </types>
+		    <vars/>
+		  </mod>
+		  <funcs>
+		    <func id="2" nam="SpeedLimiter_Execute">
+		      <ret id="1" ips="4" pas="4" tc="27" trf="3">
+		        <comp id="1" ips="1" pas="4"/>
+		        <comp id="2" ips="1" pas="4"/>
+		      </ret>
+		      <parms>
+		        <parm id="4" ips="2" nam="requestedSpeedKph" pas="2" tc="10" tmd="0x800000000000000" trf="4"/>
+		        <parm id="5" ips="2" nam="limpHomeActive" pas="2" tc="10" tmd="0x800000000000000"/>
+		      </parms>
+		    </func>
+		  </funcs>
+		</interface>
+		
+		<interfaceReport>
+		  <element kind="section" name="Parameter">
+		    <element indent="1" kind="interface" name="speed_kph requestedSpeedKph" passing="IN"/>
+		    <element indent="1" kind="interface" name="int limpHomeActive" passing="IN"/>
+		  </element>
+		  <element kind="section" name="Return">
+		    <element indent="1" kind="interface" name="SpeedLimiterOutput_t " passing="OUT">
+		      <element indent="2" kind="interface" name="int limitedSpeedKph" passing="OUT"/>
+		      <element indent="2" kind="interface" name="int errorInputInvalid" passing="OUT"/>
+		    </element>
+		  </element>
+		</interfaceReport>
+		<properties directory="C:\Users\prasa\OneDrive\Desktop\Tessy\Speed_Limiter\new\tessy\work\4\2" config="$(PROJECTROOT)\new\tessy\config\configuration.xml" project_root="C:\Users\prasa\OneDrive\Desktop\Tessy\Speed_Limiter" project_description="" environment="GNU GCC Eclipse CDT (Default)" kind_of_test="UNIT">
+			<source file="$(PROJECTROOT)\Speed_Limiter.c" sha1="a437c518d353220b6cbf669eb902608af5a70cf8"/>
+		</properties>
+		<attributes>
+		</attributes>
+		<requirements>
+			<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:2-1.0]" id="2" version="1" minor_version="0" short="R1" text="The function shall take the requested vehicle speed in km/h as input and output a limited speed value in km/h." order_no="2"/>
+			<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:3-1.0]" id="3" version="1" minor_version="0" short="R2" text="If the requested speed is negative, the output limited speed shall be set to 0 km/h and an input-invalid error flag shall be set." order_no="3"/>
+			<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:4-1.0]" id="4" version="1" minor_version="0" short="R3" text="If the requested speed is non-negative and less than or equal to the maximum allowed speed, the output limited speed shall be equal to the requested speed." order_no="4"/>
+			<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:5-1.0]" id="5" version="1" minor_version="0" short="R4" text="If the requested speed is greater than the maximum allowed speed, the output limited speed shall be set to the configured maximum speed.&#10;" order_no="5"/>
+			<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:6-1.0]" id="6" version="1" minor_version="0" short="R5" text="If the limp-home mode is not active, only the maximum speed limitation shall apply.&#10;" order_no="6"/>
+			<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:7-1.0]" id="7" version="1" minor_version="0" short="R6" text="If the limp-home mode is active and the limited speed is greater than the configured limp-home speed, the output limited speed shall be reduced to the limp-home speed.&#10;" order_no="7"/>
+			<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:8-1.0]" id="8" version="1" minor_version="0" short="R7" text="If the limp-home mode is active and the limited speed is less than or equal to the limp-home speed, the output limited speed shall remain unchanged.&#10;" order_no="8"/>
+			<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:9-1.0]" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" order_no="9"/>
+		</requirements>
+	</summary>
+	<module>
+	</module>
+	<testobject success="notok">
+		<testcase id="1" uuid="b94d6cdb-8c6e-4683-9637-64b9e1a5d250" dbid="1029" success="ok" testdata_success="ok" is_faultinjection_testcase="false">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:3-1.0]" id="3" version="1" minor_version="0" short="R2" text="If the requested speed is negative, the output limited speed shall be set to 0 km/h and an input-invalid error flag shall be set." order_no="3"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:9-1.0]" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" order_no="9"/>
+			</requirements>
+			<teststep id="1.1" uuid="cecaf930-3e62-4731-bfb0-6a50ec64e088" dbid="1030" success="ok" testdata_success="ok" repeat_count="1">
+				<inputs>
+					<input name="limpHomeActive" type="int" type_modifier="" unit="" id="5" value="0" use="1"/>
+					<input name="requestedSpeedKph" type="speed_kph" type_modifier="" unit="" id="4" value="-10" use="1"/>
+				</inputs>
+				<results>
+					<result name="SpeedLimiter_Execute().limitedSpeedKph" type="int" type_modifier="" unit="" id="2" expected_value="0" actual_value="0" success="ok" use="1"/>
+					<result name="SpeedLimiter_Execute().errorInputInvalid" type="int" type_modifier="" unit="" id="3" expected_value="1" actual_value="1" success="ok" use="1"/>
+				</results>
+				<metrics>
+					<result_significance value="true" result="ok"/>
+				</metrics>
+			</teststep>
+		</testcase>
+		<testcase id="2" uuid="ca902ebe-691f-41a6-ad38-91437c79799c" dbid="1031" success="ok" testdata_success="ok" is_faultinjection_testcase="false">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:2-1.0]" id="2" version="1" minor_version="0" short="R1" text="The function shall take the requested vehicle speed in km/h as input and output a limited speed value in km/h." order_no="2"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:9-1.0]" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" order_no="9"/>
+			</requirements>
+			<teststep id="2.1" uuid="5d9750d0-6792-41d4-b505-299ac3926b61" dbid="1032" success="ok" testdata_success="ok" repeat_count="1">
+				<inputs>
+					<input name="limpHomeActive" type="int" type_modifier="" unit="" id="5" value="0" use="1"/>
+					<input name="requestedSpeedKph" type="speed_kph" type_modifier="" unit="" id="4" value="0" use="1"/>
+				</inputs>
+				<results>
+					<result name="SpeedLimiter_Execute().limitedSpeedKph" type="int" type_modifier="" unit="" id="2" expected_value="0" actual_value="0" success="ok" use="1"/>
+					<result name="SpeedLimiter_Execute().errorInputInvalid" type="int" type_modifier="" unit="" id="3" expected_value="0" actual_value="0" success="ok" use="1"/>
+				</results>
+				<metrics>
+					<result_significance value="true" result="ok"/>
+				</metrics>
+			</teststep>
+		</testcase>
+		<testcase id="3" uuid="4f536d51-5c15-49da-82dc-0827c874b607" dbid="1033" success="ok" testdata_success="ok" is_faultinjection_testcase="false">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:2-1.0]" id="2" version="1" minor_version="0" short="R1" text="The function shall take the requested vehicle speed in km/h as input and output a limited speed value in km/h." order_no="2"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:9-1.0]" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" order_no="9"/>
+			</requirements>
+			<teststep id="3.1" uuid="d4c4cdd9-8908-4e04-81e7-fbb5ad9f2304" dbid="1034" success="ok" testdata_success="ok" repeat_count="1">
+				<inputs>
+					<input name="limpHomeActive" type="int" type_modifier="" unit="" id="5" value="0" use="1"/>
+					<input name="requestedSpeedKph" type="speed_kph" type_modifier="" unit="" id="4" value="50" use="1"/>
+				</inputs>
+				<results>
+					<result name="SpeedLimiter_Execute().limitedSpeedKph" type="int" type_modifier="" unit="" id="2" expected_value="50" actual_value="50" success="ok" use="1"/>
+					<result name="SpeedLimiter_Execute().errorInputInvalid" type="int" type_modifier="" unit="" id="3" expected_value="0" actual_value="0" success="ok" use="1"/>
+				</results>
+				<metrics>
+					<result_significance value="true" result="ok"/>
+				</metrics>
+			</teststep>
+		</testcase>
+		<testcase id="4" uuid="db30f6c5-39e6-47f5-82b7-14ae897396dc" dbid="1035" success="ok" testdata_success="ok" is_faultinjection_testcase="false">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:4-1.0]" id="4" version="1" minor_version="0" short="R3" text="If the requested speed is non-negative and less than or equal to the maximum allowed speed, the output limited speed shall be equal to the requested speed." order_no="4"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:5-1.0]" id="5" version="1" minor_version="0" short="R4" text="If the requested speed is greater than the maximum allowed speed, the output limited speed shall be set to the configured maximum speed.&#10;" order_no="5"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:6-1.0]" id="6" version="1" minor_version="0" short="R5" text="If the limp-home mode is not active, only the maximum speed limitation shall apply.&#10;" order_no="6"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:9-1.0]" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" order_no="9"/>
+			</requirements>
+			<teststep id="4.1" uuid="f3fee866-c5b4-487d-b412-15315d4423f8" dbid="1036" success="ok" testdata_success="ok" repeat_count="1">
+				<inputs>
+					<input name="limpHomeActive" type="int" type_modifier="" unit="" id="5" value="0" use="1"/>
+					<input name="requestedSpeedKph" type="speed_kph" type_modifier="" unit="" id="4" value="200" use="1"/>
+				</inputs>
+				<results>
+					<result name="SpeedLimiter_Execute().limitedSpeedKph" type="int" type_modifier="" unit="" id="2" expected_value="180" actual_value="180" success="ok" use="1"/>
+					<result name="SpeedLimiter_Execute().errorInputInvalid" type="int" type_modifier="" unit="" id="3" expected_value="0" actual_value="0" success="ok" use="1"/>
+				</results>
+				<metrics>
+					<result_significance value="true" result="ok"/>
+				</metrics>
+			</teststep>
+		</testcase>
+		<testcase id="5" uuid="848d5bd0-2306-409d-85ed-f5d1c19a8555" dbid="1037" success="ok" testdata_success="ok" is_faultinjection_testcase="false">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:8-1.0]" id="8" version="1" minor_version="0" short="R7" text="If the limp-home mode is active and the limited speed is less than or equal to the limp-home speed, the output limited speed shall remain unchanged.&#10;" order_no="8"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:9-1.0]" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" order_no="9"/>
+			</requirements>
+			<teststep id="5.1" uuid="1d45d606-3cdb-48e7-ae61-0e070f0cfeb5" dbid="1038" success="ok" testdata_success="ok" repeat_count="1">
+				<inputs>
+					<input name="limpHomeActive" type="int" type_modifier="" unit="" id="5" value="1" use="1"/>
+					<input name="requestedSpeedKph" type="speed_kph" type_modifier="" unit="" id="4" value="40" use="1"/>
+				</inputs>
+				<results>
+					<result name="SpeedLimiter_Execute().limitedSpeedKph" type="int" type_modifier="" unit="" id="2" expected_value="40" actual_value="40" success="ok" use="1"/>
+					<result name="SpeedLimiter_Execute().errorInputInvalid" type="int" type_modifier="" unit="" id="3" expected_value="0" actual_value="0" success="ok" use="1"/>
+				</results>
+				<metrics>
+					<result_significance value="true" result="ok"/>
+				</metrics>
+			</teststep>
+		</testcase>
+		<testcase id="6" uuid="fecaf5ca-b5a1-4bf0-b737-fc86870b6c1e" dbid="1039" success="ok" testdata_success="ok" is_faultinjection_testcase="false">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:7-1.0]" id="7" version="1" minor_version="0" short="R6" text="If the limp-home mode is active and the limited speed is greater than the configured limp-home speed, the output limited speed shall be reduced to the limp-home speed.&#10;" order_no="7"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:9-1.0]" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" order_no="9"/>
+			</requirements>
+			<teststep id="6.1" uuid="4b583773-a166-4f2e-bbf6-9716e83833a8" dbid="1040" success="ok" testdata_success="ok" repeat_count="1">
+				<inputs>
+					<input name="limpHomeActive" type="int" type_modifier="" unit="" id="5" value="1" use="1"/>
+					<input name="requestedSpeedKph" type="speed_kph" type_modifier="" unit="" id="4" value="120" use="1"/>
+				</inputs>
+				<results>
+					<result name="SpeedLimiter_Execute().limitedSpeedKph" type="int" type_modifier="" unit="" id="2" expected_value="60" actual_value="60" success="ok" use="1"/>
+					<result name="SpeedLimiter_Execute().errorInputInvalid" type="int" type_modifier="" unit="" id="3" expected_value="0" actual_value="0" success="ok" use="1"/>
+				</results>
+				<metrics>
+					<result_significance value="true" result="ok"/>
+				</metrics>
+			</teststep>
+		</testcase>
+		<testcase id="7" uuid="bc6c773e-138a-4ada-9841-5f3307ee9a60" dbid="1041" success="notok" testdata_success="notok" is_faultinjection_testcase="false">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:7-1.0]" id="7" version="1" minor_version="0" short="R6" text="If the limp-home mode is active and the limited speed is greater than the configured limp-home speed, the output limited speed shall be reduced to the limp-home speed.&#10;" order_no="7"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" content_type="PLAIN" identifier="[SPEED:9-1.0]" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" order_no="9"/>
+			</requirements>
+			<teststep id="7.1" uuid="609b2f1a-8f2c-4f9f-b6b0-d4a2a08db648" dbid="1042" success="notok" testdata_success="notok" repeat_count="1">
+				<inputs>
+					<input name="limpHomeActive" type="int" type_modifier="" unit="" id="5" value="1" use="1"/>
+					<input name="requestedSpeedKph" type="speed_kph" type_modifier="" unit="" id="4" value="220" use="1"/>
+				</inputs>
+				<results>
+					<result name="SpeedLimiter_Execute().limitedSpeedKph" type="int" type_modifier="" unit="" id="2" expected_value="120" actual_value="60" success="notok" use="1"/>
+					<result name="SpeedLimiter_Execute().errorInputInvalid" type="int" type_modifier="" unit="" id="3" expected_value="0" actual_value="0" success="ok" use="1"/>
+				</results>
+				<metrics>
+					<result_significance value="true" result="ok"/>
+				</metrics>
+			</teststep>
+		</testcase>
+	</testobject>
+</report>

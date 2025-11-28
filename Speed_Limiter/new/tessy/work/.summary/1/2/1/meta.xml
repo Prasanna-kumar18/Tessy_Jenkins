@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<test_object name="SpeedLimiter_Execute" is_placeholder="0" orig_sha1="dda698dc8dedab665cbe99b92e21bcd4b478c52f" sha1="bad604a22cf6ad2ea6c04542409ba8d19648187f" code_lines="17,18,19,20,21,24,26,27,29,30,31,32,33,34,35,38,39,40,41,44,45,46,47,48,49,50,52,53,54">
+	<coverage_data type="STATEMENT" total="10" reached="10"/>
+	<coverage_data type="BRANCH" total="8" reached="8"/>
+	<coverage_data type="DECISION" total="8" reached="8"/>
+	<coverage_data type="MCDC" total="8" reached="8"/>
+	<test_case id="1" uuid="b94d6cdb-8c6e-4683-9637-64b9e1a5d250" tobj_uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd"/>
+	<test_case id="2" uuid="ca902ebe-691f-41a6-ad38-91437c79799c" tobj_uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd"/>
+	<test_case id="3" uuid="4f536d51-5c15-49da-82dc-0827c874b607" tobj_uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd"/>
+	<test_case id="4" uuid="db30f6c5-39e6-47f5-82b7-14ae897396dc" tobj_uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd"/>
+	<test_case id="5" uuid="848d5bd0-2306-409d-85ed-f5d1c19a8555" tobj_uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd"/>
+	<test_case id="6" uuid="fecaf5ca-b5a1-4bf0-b737-fc86870b6c1e" tobj_uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd"/>
+	<test_case id="7" uuid="bc6c773e-138a-4ada-9841-5f3307ee9a60" tobj_uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd"/>
+	<condition id="1">
+		<test_object uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd"/>
+	</condition>
+	<condition id="4">
+		<test_object uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd"/>
+	</condition>
+	<condition id="7">
+		<test_object uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd"/>
+	</condition>
+	<condition id="10">
+		<test_object uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd"/>
+	</condition>
+</test_object>

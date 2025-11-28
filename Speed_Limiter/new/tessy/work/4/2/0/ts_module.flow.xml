@@ -1,0 +1,68 @@
+<functions tessy_version="5.1.14">
+ <files>
+  <file id="1" name="C:\Users\prasa\OneDrive\Desktop\Tessy\Speed_Limiter\Speed_Limiter.c"/>
+ </files>
+ <function id="16777218" name="SpeedLimiter_Execute" from="17,22" to="54,1" body_from="19,1" pplines="21,58" file="C:\Users\prasa\OneDrive\Desktop\Tessy\Speed_Limiter\Speed_Limiter.c">
+  <flow>
+   <statement text="n.a." from="20,5" to="24,30"/>
+   <if condition_id="1" from="26,5" to="35,5">
+    <then>
+     <statement text="n.a." from="29,9" to="30,34"/>
+    </then>
+    <else from="32,5" to="35,5">
+     <statement text="n.a." from="34,9" to="34,33"/>
+    </else>
+   </if>
+   <if condition_id="4" from="38,5" to="41,5">
+    <then>
+     <statement text="n.a." from="40,9" to="40,29"/>
+    </then>
+    <else synthetic="1"/>
+   </if>
+   <if condition_id="7" from="44,5" to="50,5">
+    <then>
+     <if condition_id="10" from="46,9" to="49,9">
+      <then>
+       <statement text="n.a." from="48,13" to="48,34"/>
+      </then>
+      <else synthetic="1"/>
+     </if>
+    </then>
+    <else synthetic="1"/>
+   </if>
+   <statement text="n.a." from="52,5" to="52,31"/>
+   <return from="53,5" to="53,15">
+    <statement text="n.a." from="53,12" to="53,15"/>
+   </return>
+  </flow>
+  <calls/>
+  <conditions>
+   <condition id="1" text="1" from="26,8" to="26,30">
+    <atom id="1" value="(requestedSpeedKph &#60; 0)"/>
+   </condition>
+   <condition id="4" text="2" from="38,8" to="38,29">
+    <atom id="2" value="(temp &#62; 180)"/>
+   </condition>
+   <condition id="7" text="3" from="44,8" to="44,28">
+    <atom id="3" value="(limpHomeActive != 0)"/>
+   </condition>
+   <condition id="10" text="4" from="46,12" to="46,34">
+    <atom id="4" value="(temp &#62; 60)"/>
+   </condition>
+  </conditions>
+  <branches>
+   <statement id="1"/>
+   <branch id="2" type="then" condition_id="1" C0="1" C1="1" from="27,5" to="31,5"/>
+   <branch id="3" type="else" condition_id="1" C0="1" C1="1" from="33,5" to="35,5"/>
+   <statement id="4"/>
+   <branch id="5" type="then" condition_id="4" C0="1" C1="1" from="39,5" to="41,5"/>
+   <branch id="6" type="else" condition_id="4" C0="0" C1="1" from="41,5" to="41,5"/>
+   <statement id="7"/>
+   <branch id="8" type="then" condition_id="7" C0="1" C1="1" from="45,5" to="50,5"/>
+   <branch id="9" type="else" condition_id="7" C0="0" C1="1" from="50,5" to="50,5"/>
+   <statement id="10"/>
+   <branch id="11" type="then" condition_id="10" C0="1" C1="1" from="47,9" to="49,9"/>
+   <branch id="12" type="else" condition_id="10" C0="0" C1="1" from="49,9" to="49,9"/>
+  </branches>
+ </function>
+</functions>

@@ -1,0 +1,83 @@
+*******************************************************************************
+* MODULE                   Speed_Limiter
+* TESTOBJECT               SpeedLimiter_Execute
+*******************************************************************************
+* MODE OF INSTRUMENTATION  testobject only
+* TESSY VERSION            5.1.14
+* DATE OF INSTRUMENTATION  27.11.2025 11:21:12
+*******************************************************************************
+* DC-COVERAGE              100.00%
+*******************************************************************************
+* DECISIONS                4
+* UNREACHED DECISIONS      0
+* REACHED DECISIONS        4
+*******************************************************************************
+* SOURCE(S):
+* C:\Users\prasa\OneDrive\Desktop\Tessy\Speed_Limiter\Speed_Limiter.c
+*******************************************************************************
+
+
+
+   File     : C:\Users\prasa\OneDrive\Desktop\Tessy\Speed_Limiter\Speed_Limiter.c
+   Function : SpeedLimiter_Execute
+   Line     : 26
+   Decision : (requestedSpeedKph < 0)
+   Coverage : 100.00%
+
+   | Result |
+   +--------+---
+   |   0    | X
+   |   1    | X
+
+
+*******************************************************************************
+
+
+
+   File     : C:\Users\prasa\OneDrive\Desktop\Tessy\Speed_Limiter\Speed_Limiter.c
+   Function : SpeedLimiter_Execute
+   Line     : 38
+   Decision : (temp > 180)
+   Coverage : 100.00%
+
+   | Result |
+   +--------+---
+   |   0    | X
+   |   1    | X
+
+
+*******************************************************************************
+
+
+
+   File     : C:\Users\prasa\OneDrive\Desktop\Tessy\Speed_Limiter\Speed_Limiter.c
+   Function : SpeedLimiter_Execute
+   Line     : 44
+   Decision : (limpHomeActive != 0)
+   Coverage : 100.00%
+
+   | Result |
+   +--------+---
+   |   0    | X
+   |   1    | X
+
+
+*******************************************************************************
+
+
+
+   File     : C:\Users\prasa\OneDrive\Desktop\Tessy\Speed_Limiter\Speed_Limiter.c
+   Function : SpeedLimiter_Execute
+   Line     : 46
+   Decision : (temp > 60)
+   Coverage : 100.00%
+
+   | Result |
+   +--------+---
+   |   0    | X
+   |   1    | X
+
+
+*******************************************************************************
+
+

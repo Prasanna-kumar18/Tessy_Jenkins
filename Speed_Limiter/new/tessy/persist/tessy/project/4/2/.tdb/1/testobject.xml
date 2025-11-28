@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testobject name="SpeedLimiter_Execute" type="0" id="1027" foreign_id="0" testdata_id="1" state_mask="0x0113CF0000003788" last_id="0" child_count="7" uuid="adcfbcbb-aa0d-4637-b394-42d758524cbd" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764222669828" last_synchronized="0">
+	<version value="5.1.14">
+	</version>
+	<properties>
+	</properties>
+	<testitems>
+		<testcase name="" type="1" id="1029" foreign_id="0" testdata_id="1073741823" state_mask="0x3700" testcase_number="1" child_count="1" description="" specification="" comment="" uuid="b94d6cdb-8c6e-4683-9637-64b9e1a5d250" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764222346519" last_synchronized="0">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="3" version="1" minor_version="0" short="R2" text="If the requested speed is negative, the output limited speed shall be set to 0 km/h and an input-invalid error flag shall be set." value="3"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" value="9"/>
+			</requirements>
+			<teststep name="" id="1030" foreign_id="0" testdata_id="1073741824" type="1" state_mask="0x3700" repeat_count="1" description="" specification="" comment="" uuid="cecaf930-3e62-4731-bfb0-6a50ec64e088" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764218526613" last_synchronized="0">
+			</teststep>
+		</testcase>
+		<testcase name="" type="1" id="1031" foreign_id="0" testdata_id="1073741825" state_mask="0x3700" testcase_number="2" child_count="1" description="" specification="" comment="" uuid="ca902ebe-691f-41a6-ad38-91437c79799c" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764222347162" last_synchronized="0">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="2" version="1" minor_version="0" short="R1" text="The function shall take the requested vehicle speed in km/h as input and output a limited speed value in km/h." value="2"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" value="9"/>
+			</requirements>
+			<teststep name="" id="1032" foreign_id="0" testdata_id="1073741826" type="1" state_mask="0x3700" repeat_count="1" description="" specification="" comment="" uuid="5d9750d0-6792-41d4-b505-299ac3926b61" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764218526623" last_synchronized="0">
+			</teststep>
+		</testcase>
+		<testcase name="" type="1" id="1033" foreign_id="0" testdata_id="1073741827" state_mask="0x3700" testcase_number="3" child_count="1" description="" specification="" comment="" uuid="4f536d51-5c15-49da-82dc-0827c874b607" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764222347741" last_synchronized="0">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="2" version="1" minor_version="0" short="R1" text="The function shall take the requested vehicle speed in km/h as input and output a limited speed value in km/h." value="2"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" value="9"/>
+			</requirements>
+			<teststep name="" id="1034" foreign_id="0" testdata_id="1073741828" type="1" state_mask="0x3700" repeat_count="1" description="" specification="" comment="" uuid="d4c4cdd9-8908-4e04-81e7-fbb5ad9f2304" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764218526629" last_synchronized="0">
+			</teststep>
+		</testcase>
+		<testcase name="" type="1" id="1035" foreign_id="0" testdata_id="1073741829" state_mask="0x3700" testcase_number="4" child_count="1" description="" specification="" comment="" uuid="db30f6c5-39e6-47f5-82b7-14ae897396dc" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764222348312" last_synchronized="0">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="4" version="1" minor_version="0" short="R3" text="If the requested speed is non-negative and less than or equal to the maximum allowed speed, the output limited speed shall be equal to the requested speed." value="4"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="5" version="1" minor_version="0" short="R4" text="If the requested speed is greater than the maximum allowed speed, the output limited speed shall be set to the configured maximum speed.&#10;" value="5"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="6" version="1" minor_version="0" short="R5" text="If the limp-home mode is not active, only the maximum speed limitation shall apply.&#10;" value="6"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" value="9"/>
+			</requirements>
+			<teststep name="" id="1036" foreign_id="0" testdata_id="1073741830" type="1" state_mask="0x3700" repeat_count="1" description="" specification="" comment="" uuid="f3fee866-c5b4-487d-b412-15315d4423f8" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764218680752" last_synchronized="0">
+			</teststep>
+		</testcase>
+		<testcase name="" type="1" id="1037" foreign_id="0" testdata_id="1073741831" state_mask="0x3700" testcase_number="5" child_count="1" description="" specification="" comment="" uuid="848d5bd0-2306-409d-85ed-f5d1c19a8555" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764222348914" last_synchronized="0">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="8" version="1" minor_version="0" short="R7" text="If the limp-home mode is active and the limited speed is less than or equal to the limp-home speed, the output limited speed shall remain unchanged.&#10;" value="8"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" value="9"/>
+			</requirements>
+			<teststep name="" id="1038" foreign_id="0" testdata_id="1073741832" type="1" state_mask="0x3700" repeat_count="1" description="" specification="" comment="" uuid="1d45d606-3cdb-48e7-ae61-0e070f0cfeb5" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764218785377" last_synchronized="0">
+			</teststep>
+		</testcase>
+		<testcase name="" type="1" id="1039" foreign_id="0" testdata_id="1073741833" state_mask="0x3700" testcase_number="6" child_count="1" description="" specification="" comment="" uuid="fecaf5ca-b5a1-4bf0-b737-fc86870b6c1e" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764222349551" last_synchronized="0">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="7" version="1" minor_version="0" short="R6" text="If the limp-home mode is active and the limited speed is greater than the configured limp-home speed, the output limited speed shall be reduced to the limp-home speed.&#10;" value="7"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" value="9"/>
+			</requirements>
+			<teststep name="" id="1040" foreign_id="0" testdata_id="1073741834" type="1" state_mask="0x3700" repeat_count="1" description="" specification="" comment="" uuid="4b583773-a166-4f2e-bbf6-9716e83833a8" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764218785360" last_synchronized="0">
+			</teststep>
+		</testcase>
+		<testcase name="" type="1" id="1041" foreign_id="0" testdata_id="1073741835" state_mask="0x3700" testcase_number="7" child_count="1" description="" specification="" comment="" uuid="bc6c773e-138a-4ada-9841-5f3307ee9a60" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764222669828" last_synchronized="0">
+			<requirements>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="7" version="1" minor_version="0" short="R6" text="If the limp-home mode is active and the limited speed is greater than the configured limp-home speed, the output limited speed shall be reduced to the limp-home speed.&#10;" value="7"/>
+				<requirement doc_name="Speed_Limiter" doc_alias="SPEED" id="9" version="1" minor_version="0" short="R8" text="In all cases, the output limited speed shall never be negative.&#10;" value="9"/>
+			</requirements>
+			<teststep name="" id="1042" foreign_id="0" testdata_id="1073741836" type="1" state_mask="0x3700" repeat_count="1" description="" specification="" comment="" uuid="609b2f1a-8f2c-4f9f-b6b0-d4a2a08db648" testitem_state_mask="0x80" usercode_state_mask="0x00" last_modified="1764222669828" last_synchronized="0">
+			</teststep>
+		</testcase>
+	</testitems>
+</testobject>
